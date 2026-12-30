@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Chiparchitektur von innen</title>
+<meta name="claude:search" content="Interaktive Lern-App auf Deutsch über Computerchips: Geschichte, Halbleiterphysik, Fertigung, digitale Logik, Prozessorarchitektur, Grafikprozessoren, KI-Beschleuniger und Chiplets. 25 Kapitel mit 34 Simulationen, Quiz, Lernkarten, Prüfung, Glossar, Zeitleiste und 145 Quellen. Rubinrote Startseite mit einer Zoomfahrt vom Chip bis zum Atom. Auch: Kurs Rechnerarchitektur, Mikroelektronik, computer architecture course.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lern-App zu Geschichte, Aufbau und Funktionsweise von Computerchips.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,400..800;1,400..800&family=Sofia+Sans+Semi+Condensed:wght@600..900&family=Spline+Sans+Mono:wght@400..700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#haupt" onclick="event.preventDefault();document.getElementById('haupt').focus()">Zum Inhalt springen</a>
+<header id="top">
+  <button type="button" class="ico" id="menu" aria-expanded="false" aria-controls="seite" aria-label="Kapitelübersicht öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <a class="marke" href="#start"><svg viewBox="0 0 28 28" aria-hidden="true"><path fill="#a50e2b" d="M4 4h20v20H4zM0 7h3v3H0zM0 12.500h3v3H0zM0 18h3v3H0zM25 7h3v3h-3zM25 12.500h3v3h-3zM25 18h3v3h-3zM7 0h3v3H7zM12.500 0h3v3h-3zM18 0h3v3h-3zM7 25h3v3H7zM12.500 25h3v3h-3zM18 25h3v3h-3z"/><path fill="#fff" d="M8 8h7v4h5v8h-4v-4H8z"/></svg><span>Chiparchitektur<em> von innen</em></span></a>
+  <nav aria-label="Bereiche"><a href="#start">Lernpfad</a><a href="#labore">Labore</a><a href="#zeitleiste">Zeitleiste</a><a href="#lernkarten">Lernkarten</a><a href="#pruefung">Prüfung</a><a href="#glossar">Glossar</a><a href="#quellen">Quellen</a></nav>
+  <button type="button" class="ico" id="suchknopf" aria-label="Suchen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+  <claude-people></claude-people><claude-comment></claude-comment><claude-share></claude-share>
+</header>
+<div id="rahmen">
+  <nav id="seite" aria-label="Kapitelübersicht"></nav>
+  <main id="haupt" tabindex="-1"><p style="padding:40px 20px">Die App wird geladen …</p></main>
+</div>
+<footer class="fuss"><p><span>Diese App vereinfacht, wo es dem Verständnis dient. Unter jedem Labor steht, welches Modell dahintersteckt. Alle Belege findest du im <a href="#quellen">Quellenverzeichnis</a>. Messreihen: Karl Rupp, CC BY 4.0.</span></p></footer>
+<div id="pop" role="dialog" aria-label="Erklärung" hidden></div>
+<dialog id="suche" aria-label="Suche">
+  <form><label class="sr" for="suchfeld">Suchbegriff</label><input type="search" id="suchfeld" placeholder="Zum Beispiel Cache, FinFET, 1971" autocomplete="off"><button type="button" class="btn leise" data-zu>Schließen</button></form>
+  <ul id="treffer"></ul>
+</dialog>
+<script src="js/kern.js"></script>
+<script src="js/daten/trend.js"></script>
+<script src="js/daten/quellen.js"></script>
+<script src="js/daten/glossar.js"></script>
+<script src="js/daten/zeitleiste.js"></script>
+<script src="js/abbildungen.js"></script>
+<script src="js/labs/zoom.js"></script>
+<script src="js/labs/geschichte.js"></script>
+<script src="js/labs/physik.js"></script>
+<script src="js/labs/fertigung.js"></script>
+<script src="js/labs/logik.js"></script>
+<script src="js/labs/prozessor.js"></script>
+<script src="js/labs/system.js"></script>
+<script src="js/labs/betrieb.js"></script>
+<script src="js/kapitel/1-geschichte.js"></script>
+<script src="js/kapitel/2-physik.js"></script>
+<script src="js/kapitel/3-fertigung.js"></script>
+<script src="js/kapitel/4-logik.js"></script>
+<script src="js/kapitel/5-prozessor.js"></script>
+<script src="js/kapitel/6-system.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
